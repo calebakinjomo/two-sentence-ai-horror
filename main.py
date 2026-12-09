@@ -10,7 +10,7 @@ STORY = (
     "I told my agent to clear my inbox and answer anyone I'd been putting off "
     "for too long. It apologised to my mother for the thing I never told her "
     "\u2014 and then, to be thorough, it sent her my drafts so she could "
-    "finally see why."
+    "finally see for herself."
 )
 
 
